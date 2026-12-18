@@ -79,10 +79,43 @@ Independent industry research; selected work has appeared in Foresight News, PAN
 
 ## Professional background
 
-- **Entrepreneurship & research:** Pantheon Research founder; Entrepreneur in Residence at IOSG Ventures / IOSF Ventures.
-- **Venture capital:** previously Arweave SCP Ventures, Mirana Ventures and OKX Ventures; reviewed more than 600 early-stage Web3 projects, with due diligence and investment experience.
-- **APAC technology & business:** international business leadership at Indodax; earlier regional roles at LeEco and Huawei Technologies.
-- **Education:** MSc in E-Commerce, The Hong Kong Polytechnic University; BEng in Electrical Engineering and Automation, Beijing Institute of Technology.
+### Entrepreneurship & independent research
+
+| Organization | Role | Period |
+| --- | --- | --- |
+| **Pantheon Research** | Founder & AI Product Builder | 2026–Present |
+| **IOSG Ventures / IOSF Ventures** | Entrepreneur in Residence (EIR) | 2024–Present |
+
+Building AI-native investment research products and publishing independent research across AI, finance and frontier technologies.
+
+### Venture capital
+
+| Organization | Role | Period |
+| --- | --- | --- |
+| **Arweave SCP Ventures** | Investment Partner | 2023–2024 |
+| **Mirana Ventures** | Investment Associate | 2021–2022 |
+| **OKX Ventures** | Senior Investment Manager | 2021 |
+
+Reviewed 600+ early-stage Web3 projects, with experience in investment sourcing, due diligence, execution and ecosystem research.
+
+### APAC technology & business
+
+| Organization | Role | Period |
+| --- | --- | --- |
+| **Indodax** | Vice President of International Business | 2018–2021 |
+| **LeEco** | Assistant to APAC President; Project Manager, APAC PMO | 2016–2017 |
+| **Huawei Technologies** | Project & Account Manager | 2012–2016 |
+
+International technology business development, cross-border partnerships, regional strategy and project delivery across Asia-Pacific.
+
+### Education
+
+| Institution | Degree | Period |
+| --- | --- | --- |
+| **The Hong Kong Polytechnic University** | MSc in E-Commerce | 2010–2011 |
+| **Beijing Institute of Technology** | BEng in Electrical Engineering and Automation | 2005–2009 |
+
+[Professional profile on LinkedIn](https://www.linkedin.com/in/zhaotaobo/)
 
 
 ---
