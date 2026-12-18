@@ -22,7 +22,7 @@ Engineering focus: data provenance and freshness, rule-based valuation and risk 
 
 [Live product](https://pantheon-research.com/) · [Architecture & methodology](https://github.com/0xjacobzhao-byte/pantheon-research-overview)
 
-[**Pantheon Research Lab**](https://github.com/0xjacobzhao-byte/pantheon-research-buidl-quests-2026) · Open-source Python examples for comparing model responses and tracing financial evidence. The core research engines and production platform remain closed source.
+[**Pantheon Research Lab**](https://github.com/0xjacobzhao-byte/pantheon-research-lab) · Open-source Python examples for comparing model responses and tracing financial evidence. The core research engines and production platform remain closed source.
 
 > **2026 Global FinTech Hackcelerator finalist — Singapore FinTech Festival**  
 > Pantheon Research was one of 18 finalists selected from 195 applications across 52 jurisdictions, addressing Julius Baer's private banking challenge for digitally native high-net-worth clients.  
